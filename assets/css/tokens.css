@@ -1,0 +1,40 @@
+/**
+ * NDV Reviews — shared front-end design tokens.
+ *
+ * Single canonical source for the customer-facing "Trust Panel" design
+ * system. Every front-end stylesheet in both plugins (free display/collect/
+ * marquee/reviews and add-on styles) depends on this handle
+ * instead of hand-copying these custom properties — they used to each
+ * declare their own near-identical copy, which drifted slightly out of
+ * sync file to file. Declared at :root so it's available anywhere on the
+ * page, including elements appended directly to <body> (e.g. the photo
+ * lightbox), not just inside a specific wrapper class.
+ *
+ * The wp-admin skin (assets/css/admin.css) intentionally keeps its own
+ * separate token set — it's a different visual context, not customer-facing.
+ */
+:root {
+	--ndv-reviews-ink: #181a1f;
+	--ndv-reviews-slate: #626b7a;
+	--ndv-reviews-faint: #687180; /* 4.5:1 on --ndv-reviews-haze, 4.9:1 on white */
+	--ndv-reviews-paper: #ffffff;
+	--ndv-reviews-haze: #f5f6f8;
+	--ndv-reviews-line: #e8eaef;
+	--ndv-reviews-gold: #d97706; /* filled stars: 3.2:1 on white (non-text minimum 3:1) */
+	--ndv-reviews-star-empty: #c5cad3;
+	--ndv-reviews-heart: #d6334f;
+	--ndv-reviews-gold-soft: #fbe7c6;
+	--ndv-reviews-verdant: #0f7d5b;
+	--ndv-reviews-verdant-soft: #e7f3ee;
+	--ndv-reviews-rose: #c0392b;
+	/* Accent defaults; Display\Design::inline_css() overrides both from the
+	   Design screen (accent-ink = readable text colour on the accent). */
+	--ndv-reviews-accent: #181a1f;
+	--ndv-reviews-accent-ink: #ffffff;
+	/* Base text size every review surface scales from (Design > Text size). */
+	--ndv-reviews-text: 15px;
+	--ndv-reviews-r: 16px;
+	--ndv-reviews-r-sm: 10px;
+	--ndv-reviews-shadow: 0 1px 2px rgba(20,22,28,.05), 0 14px 30px -20px rgba(20,22,28,.25);
+	--ndv-reviews-font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
