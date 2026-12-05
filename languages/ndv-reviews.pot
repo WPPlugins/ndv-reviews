@@ -2,14 +2,14 @@
 # This file is distributed under the GPLv2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: NDV Reviews for WooCommerce 1.0.3\n"
-"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/ndv-reviews\n"
+"Project-Id-Version: NDV Reviews for WooCommerce 1.0.4\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/rosette-reviews\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-25T22:29:23+00:00\n"
+"POT-Creation-Date: 2026-12-05T19:26:56+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: ndv-reviews\n"
@@ -21,7 +21,7 @@ msgstr ""
 
 #. Plugin URI of the plugin
 #: ndv-reviews.php
-msgid "https://nowdigiverse.com/products/ndv-reviews/"
+msgid "https://www.nowdigiverse.com/products/ndv-reviews/"
 msgstr ""
 
 #. Description of the plugin
@@ -120,82 +120,89 @@ msgstr ""
 msgid "Active criteria"
 msgstr ""
 
-#. translators: 1: active count, 2: max allowed.
-#: includes/Admin/CriteriaPage.php:180
+#. translators: %s: number of active criteria.
+#: includes/Admin/CriteriaPage.php:183
 #, php-format
-msgid "Customers rate each active criterion when leaving a review. Active: %1$d of %2$d."
+msgid "Customers rate each active criterion when leaving a review. Active: %s."
 msgstr ""
 
-#: includes/Admin/CriteriaPage.php:190
+#. translators: 1: active count, 2: maximum set for this site.
+#: includes/Admin/CriteriaPage.php:188
+#, php-format
+msgid "Customers rate each active criterion when leaving a review. Active: %1$s of %2$s."
+msgstr ""
+
+#: includes/Admin/CriteriaPage.php:199
 msgid "Name"
 msgstr ""
 
-#: includes/Admin/CriteriaPage.php:191
+#: includes/Admin/CriteriaPage.php:200
 #: includes/Admin/RequestsPage.php:478
 #: includes/Privacy/Privacy.php:279
 msgid "Status"
 msgstr ""
 
-#: includes/Admin/CriteriaPage.php:192
+#: includes/Admin/CriteriaPage.php:201
 #: includes/Admin/QuestionsPage.php:224
 #: includes/Admin/RequestsPage.php:484
 msgid "Actions"
 msgstr ""
 
-#: includes/Admin/CriteriaPage.php:197
+#: includes/Admin/CriteriaPage.php:206
 msgid "No criteria yet."
 msgstr ""
 
-#: includes/Admin/CriteriaPage.php:204
+#: includes/Admin/CriteriaPage.php:213
 #: includes/Admin/QuestionsPage.php:222
+#: includes/Integrations/Elementor/Widgets/WidgetStyleTrait.php:100
 msgid "Active"
 msgstr ""
 
-#: includes/Admin/CriteriaPage.php:204
+#: includes/Admin/CriteriaPage.php:213
 msgid "Inactive"
 msgstr ""
 
-#: includes/Admin/CriteriaPage.php:211
+#: includes/Admin/CriteriaPage.php:220
 #: includes/Admin/QuestionsPage.php:273
 msgid "Deactivate"
 msgstr ""
 
-#: includes/Admin/CriteriaPage.php:211
+#: includes/Admin/CriteriaPage.php:220
 #: includes/Admin/QuestionsPage.php:273
 msgid "Activate"
 msgstr ""
 
-#: includes/Admin/CriteriaPage.php:214
+#: includes/Admin/CriteriaPage.php:223
 msgid "Delete this criterion and its scores?"
 msgstr ""
 
-#: includes/Admin/CriteriaPage.php:218
+#: includes/Admin/CriteriaPage.php:227
 #: includes/Admin/QuestionsPage.php:278
 msgid "Delete"
 msgstr ""
 
-#: includes/Admin/CriteriaPage.php:237
+#: includes/Admin/CriteriaPage.php:246
 msgid "Add a criterion"
 msgstr ""
 
 #. translators: %d: max criteria.
-#: includes/Admin/CriteriaPage.php:245
+#: includes/Admin/CriteriaPage.php:254
 #, php-format
 msgid "This site allows up to %d active criteria. Deactivate one to add another."
 msgstr ""
 
-#: includes/Admin/CriteriaPage.php:254
+#: includes/Admin/CriteriaPage.php:263
 msgid "e.g. Comfort"
 msgstr ""
 
-#: includes/Admin/CriteriaPage.php:256
+#: includes/Admin/CriteriaPage.php:265
 msgid "Add criterion"
 msgstr ""
 
 #: includes/Admin/DashboardPage.php:73
 #: includes/Admin/DashboardPage.php:74
-#: includes/Integrations/Elementor/Module.php:42
-#: includes/Integrations/Elementor/Module.php:69
+#: includes/Integrations/Elementor/Module.php:48
+#: includes/Integrations/Elementor/Module.php:75
 #: includes/Privacy/Privacy.php:86
 #: includes/Privacy/Privacy.php:101
 msgid "NDV Reviews"
@@ -723,125 +730,125 @@ msgstr ""
 msgid "Preview of the review summary and two sample reviews"
 msgstr ""
 
-#: includes/Admin/Health.php:270
+#: includes/Admin/Health.php:269
 msgid "Coverage"
 msgstr ""
 
-#: includes/Admin/Health.php:273
+#: includes/Admin/Health.php:272
 msgid "No products in the catalog yet."
 msgstr ""
 
 #. translators: 1: percentage of products with reviews, 2: number of products without reviews.
-#: includes/Admin/Health.php:279
+#: includes/Admin/Health.php:278
 #, php-format
 msgid "%1$s%% of products have reviews · %2$s without"
 msgstr ""
 
-#: includes/Admin/Health.php:285
+#: includes/Admin/Health.php:284
 msgid "Show products without reviews"
 msgstr ""
 
-#: includes/Admin/Health.php:375
+#: includes/Admin/Health.php:373
 msgid "Going stale"
 msgstr ""
 
-#: includes/Admin/Health.php:378
+#: includes/Admin/Health.php:376
 msgid "Checking recent sales. This usually updates within an hour."
 msgstr ""
 
-#: includes/Admin/Health.php:383
+#: includes/Admin/Health.php:381
 msgid "in the last 12 months"
 msgstr ""
 
 #. translators: %s: number of days.
-#: includes/Admin/Health.php:385
+#: includes/Admin/Health.php:383
 #, php-format
 msgid "in the last %s day"
 msgid_plural "in the last %s days"
 msgstr[0] ""
 msgstr[1] ""
 
-#: includes/Admin/Health.php:387
+#: includes/Admin/Health.php:385
 msgid "No sales in the recent window, so nothing to check."
 msgstr ""
 
 #. translators: %s: "in the last 12 months" or "in the last N days".
-#: includes/Admin/Health.php:392
+#: includes/Admin/Health.php:390
 #, php-format
 msgid "No product that sold recently has gone without a review %s."
 msgstr ""
 
 #. translators: 1: number of products, 2: "in the last 12 months" or "in the last N days".
-#: includes/Admin/Health.php:402
+#: includes/Admin/Health.php:400
 #, php-format
 msgid "%1$s product sold recently but has no review %2$s"
 msgid_plural "%1$s products sold recently but have no review %2$s"
 msgstr[0] ""
 msgstr[1] ""
 
-#: includes/Admin/Health.php:409
+#: includes/Admin/Health.php:407
 msgid "Show them"
 msgstr ""
 
-#: includes/Admin/Health.php:468
+#: includes/Admin/Health.php:465
 msgid "Replies to low reviews"
 msgstr ""
 
 #. translators: 1: replied reviews, 2: low reviews.
-#: includes/Admin/Health.php:470
+#: includes/Admin/Health.php:467
 #, php-format
 msgid "You replied to %1$s of %2$s low review"
 msgid_plural "You replied to %1$s of %2$s low reviews"
 msgstr[0] ""
 msgstr[1] ""
 
-#: includes/Admin/Health.php:478
+#: includes/Admin/Health.php:475
 msgid "Go to low reviews"
 msgstr ""
 
-#: includes/Admin/Health.php:530
+#: includes/Admin/Health.php:525
 msgid "Recent rating"
 msgstr ""
 
 #. translators: 1: recent average rating, 2: all-time average rating.
-#: includes/Admin/Health.php:532
+#: includes/Admin/Health.php:527
 #, php-format
 msgid "%1$s recently · %2$s overall"
 msgstr ""
 
-#: includes/Admin/Health.php:534
+#: includes/Admin/Health.php:529
 msgid "lower"
 msgstr ""
 
-#: includes/Admin/Health.php:680
+#: includes/Admin/Health.php:674
 msgid "Review health"
 msgstr ""
 
-#: includes/Admin/Health.php:682
+#: includes/Admin/Health.php:676
 msgid "Working out your review health. Check back in a few minutes."
 msgstr ""
 
 #. translators: %s: time since the figures were worked out, such as "5 mins".
-#: includes/Admin/Health.php:687
+#: includes/Admin/Health.php:681
 #, php-format
 msgid "Updated %s ago."
 msgstr ""
 
 #. translators: %s: number of other products.
-#: includes/Admin/Health.php:713
+#: includes/Admin/Health.php:707
 #, php-format
 msgid "and %s more"
 msgstr ""
 
-#: includes/Admin/Health.php:809
+#: includes/Admin/Health.php:803
 msgid "Showing catalog products without reviews."
 msgstr ""
 
-#: includes/Admin/Health.php:811
+#: includes/Admin/Health.php:805
 msgid "Showing products that sold recently but have no recent review."
 msgstr ""
 
-#: includes/Admin/Health.php:821
+#: includes/Admin/Health.php:815
 msgid "Show all products"
 msgstr ""
 
@@ -1275,7 +1282,7 @@ msgid "Email"
 msgstr ""
 
 #: includes/Admin/RequestsPage.php:477
-#: includes/Integrations/Elementor/Widgets/MarqueeWidget.php:96
+#: includes/Integrations/Elementor/Widgets/MarqueeWidget.php:97
 #: includes/Privacy/Privacy.php:291
 #: assets/js/blocks.js:74
 #: assets/js/blocks.js:75
@@ -1858,7 +1865,7 @@ msgid "Offered an incentive for reviewing"
 msgstr ""
 
 #. translators: %d: shortest search, in characters.
-#: includes/Display/ReviewSearch.php:156
+#: includes/Display/ReviewSearch.php:157
 #, php-format
 msgid "Type at least %d character to search."
 msgid_plural "Type at least %d characters to search."
@@ -1866,36 +1873,36 @@ msgstr[0] ""
 msgstr[1] ""
 
 #. translators: 1: number of reviews shown, 2: the search words.
-#: includes/Display/ReviewSearch.php:163
+#: includes/Display/ReviewSearch.php:164
 #, php-format
 msgid "More than %1$s reviews mention “%2$s”. The newest are shown."
 msgstr ""
 
 #. translators: %s: the search words.
-#: includes/Display/ReviewSearch.php:170
+#: includes/Display/ReviewSearch.php:171
 #, php-format
 msgid "No reviews mention “%s”"
 msgstr ""
 
 #. translators: 1: number of reviews, 2: the search words.
-#: includes/Display/ReviewSearch.php:175
+#: includes/Display/ReviewSearch.php:176
 #, php-format
 msgid "%1$s review mentions “%2$s”"
 msgid_plural "%1$s reviews mention “%2$s”"
 msgstr[0] ""
 msgstr[1] ""
 
-#: includes/Display/ReviewSearch.php:210
-#: includes/Display/ReviewSearch.php:216
+#: includes/Display/ReviewSearch.php:211
+#: includes/Display/ReviewSearch.php:217
 #: includes/Moderation/Page.php:530
 msgid "Search reviews"
 msgstr ""
 
-#: includes/Display/ReviewSearch.php:218
+#: includes/Display/ReviewSearch.php:219
 msgid "Search"
 msgstr ""
 
-#: includes/Display/ReviewSearch.php:220
+#: includes/Display/ReviewSearch.php:221
 msgid "Clear search"
 msgstr ""
 
@@ -2024,11 +2031,11 @@ msgstr ""
 msgid "Open Settings"
 msgstr ""
 
-#: includes/Display/Widgets.php:335
+#: includes/Display/Widgets.php:344
 msgid "Pause animation"
 msgstr ""
 
-#: includes/Display/Widgets.php:336
+#: includes/Display/Widgets.php:345
 msgid "Play animation"
 msgstr ""
 
@@ -2269,6 +2276,12 @@ msgstr ""
 msgid "Update step %d did not finish."
 msgstr ""
 
+#. translators: %s: product name.
+#: includes/Integrations/Elementor/Module.php:139
+#, php-format
+msgid "Editor preview: showing \"%s\" because this page is not a product. On the live page this widget shows the current product, so on a normal page set a Product ID."
+msgstr ""
+
 #: includes/Integrations/Elementor/Tags/RatingValue.php:35
 msgid "Product Rating Value"
 msgstr ""
@@ -2277,136 +2290,188 @@ msgstr ""
 msgid "Product Review Count"
 msgstr ""
 
-#: includes/Integrations/Elementor/Widgets/MarqueeWidget.php:36
+#: includes/Integrations/Elementor/Widgets/MarqueeWidget.php:37
 msgid "Reviews Marquee"
 msgstr ""
 
-#: includes/Integrations/Elementor/Widgets/MarqueeWidget.php:92
+#: includes/Integrations/Elementor/Widgets/MarqueeWidget.php:93
 #: includes/Integrations/Elementor/Widgets/ReviewsWidget.php:94
 #: includes/Integrations/Elementor/Widgets/Stars.php:93
 #: includes/Integrations/Elementor/Widgets/SummaryWidget.php:93
 msgid "Content"
 msgstr ""
 
-#: includes/Integrations/Elementor/Widgets/MarqueeWidget.php:100
+#: includes/Integrations/Elementor/Widgets/MarqueeWidget.php:101
 #: assets/js/blocks.js:157
 msgid "All products"
 msgstr ""
 
-#: includes/Integrations/Elementor/Widgets/MarqueeWidget.php:101
+#: includes/Integrations/Elementor/Widgets/MarqueeWidget.php:102
 #: assets/js/blocks.js:159
 msgid "Category"
 msgstr ""
 
-#: includes/Integrations/Elementor/Widgets/MarqueeWidget.php:108
+#: includes/Integrations/Elementor/Widgets/MarqueeWidget.php:103
+msgid "Current product"
+msgstr ""
+
+#: includes/Integrations/Elementor/Widgets/MarqueeWidget.php:104
+#: assets/js/blocks.js:158
+msgid "Specific product"
+msgstr ""
+
+#: includes/Integrations/Elementor/Widgets/MarqueeWidget.php:111
+#: includes/Moderation/ListTable.php:278
+#: assets/js/blocks.js:163
+msgid "Product ID"
+msgstr ""
+
+#: includes/Integrations/Elementor/Widgets/MarqueeWidget.php:120
 #: assets/js/blocks.js:166
 msgid "Category (slug or ID)"
 msgstr ""
 
-#: includes/Integrations/Elementor/Widgets/MarqueeWidget.php:116
+#: includes/Integrations/Elementor/Widgets/MarqueeWidget.php:128
 #: assets/js/blocks.js:198
 msgid "Rows"
 msgstr ""
 
-#: includes/Integrations/Elementor/Widgets/MarqueeWidget.php:120
+#: includes/Integrations/Elementor/Widgets/MarqueeWidget.php:132
 #: assets/js/blocks.js:201
 msgid "Single row"
 msgstr ""
 
-#: includes/Integrations/Elementor/Widgets/MarqueeWidget.php:121
+#: includes/Integrations/Elementor/Widgets/MarqueeWidget.php:133
 msgid "Two rows (crisscross)"
 msgstr ""
 
-#: includes/Integrations/Elementor/Widgets/MarqueeWidget.php:128
+#: includes/Integrations/Elementor/Widgets/MarqueeWidget.php:140
 #: assets/js/blocks.js:179
 msgid "Minimum rating"
 msgstr ""
 
-#: includes/Integrations/Elementor/Widgets/MarqueeWidget.php:138
+#: includes/Integrations/Elementor/Widgets/MarqueeWidget.php:150
 #: assets/js/blocks.js:172
 msgid "Number of reviews"
 msgstr ""
 
-#: includes/Integrations/Elementor/Widgets/MarqueeWidget.php:146
+#: includes/Integrations/Elementor/Widgets/MarqueeWidget.php:158
 msgid "Speed (seconds)"
 msgstr ""
 
-#: includes/Integrations/Elementor/Widgets/MarqueeWidget.php:154
+#: includes/Integrations/Elementor/Widgets/MarqueeWidget.php:166
 #: assets/js/blocks.js:186
 msgid "Direction"
 msgstr ""
 
-#: includes/Integrations/Elementor/Widgets/MarqueeWidget.php:158
+#: includes/Integrations/Elementor/Widgets/MarqueeWidget.php:170
+#: includes/Integrations/Elementor/Widgets/MarqueeWidget.php:210
+#: includes/Integrations/Widgets/MarqueeWidget.php:71
 #: assets/js/blocks.js:189
 msgid "Left"
 msgstr ""
 
-#: includes/Integrations/Elementor/Widgets/MarqueeWidget.php:159
+#: includes/Integrations/Elementor/Widgets/MarqueeWidget.php:171
+#: includes/Integrations/Elementor/Widgets/MarqueeWidget.php:212
+#: includes/Integrations/Widgets/MarqueeWidget.php:72
 #: assets/js/blocks.js:190
 msgid "Right"
 msgstr ""
 
-#: includes/Integrations/Elementor/Widgets/MarqueeWidget.php:160
+#: includes/Integrations/Elementor/Widgets/MarqueeWidget.php:172
+#: includes/Integrations/Widgets/MarqueeWidget.php:73
 msgid "Up (vertical)"
 msgstr ""
 
-#: includes/Integrations/Elementor/Widgets/MarqueeWidget.php:161
+#: includes/Integrations/Elementor/Widgets/MarqueeWidget.php:173
+#: includes/Integrations/Widgets/MarqueeWidget.php:74
 msgid "Down (vertical)"
 msgstr ""
 
-#: includes/Integrations/Elementor/Widgets/MarqueeWidget.php:168
+#: includes/Integrations/Elementor/Widgets/MarqueeWidget.php:180
 msgid "Gap (px)"
 msgstr ""
 
-#: includes/Integrations/Elementor/Widgets/MarqueeWidget.php:178
+#: includes/Integrations/Elementor/Widgets/MarqueeWidget.php:190
 #: assets/js/blocks.js:222
 msgid "Pause on hover"
 msgstr ""
 
-#: includes/Integrations/Elementor/Widgets/MarqueeWidget.php:186
+#: includes/Integrations/Elementor/Widgets/MarqueeWidget.php:198
+msgid "Show pause button"
+msgstr ""
+
+#: includes/Integrations/Elementor/Widgets/MarqueeWidget.php:201
+msgid "Lets visitors stop the motion (accessibility guideline WCAG 2.2.2). Hover and keyboard focus still pause it when hidden."
+msgstr ""
+
+#: includes/Integrations/Elementor/Widgets/MarqueeWidget.php:207
+msgid "Pause button alignment"
+msgstr ""
+
+#: includes/Integrations/Elementor/Widgets/MarqueeWidget.php:211
+msgid "Center"
+msgstr ""
+
+#: includes/Integrations/Elementor/Widgets/MarqueeWidget.php:221
 #: assets/js/blocks.js:228
 msgid "Verified buyers only"
 msgstr ""
 
-#: includes/Integrations/Elementor/Widgets/MarqueeWidget.php:194
+#: includes/Integrations/Elementor/Widgets/MarqueeWidget.php:229
 msgid "With photos only"
 msgstr ""
 
-#: includes/Integrations/Elementor/Widgets/MarqueeWidget.php:204
+#: includes/Integrations/Elementor/Widgets/MarqueeWidget.php:239
 #: includes/Integrations/Elementor/Widgets/Stars.php:107
-#: includes/Integrations/Elementor/Widgets/SummaryWidget.php:107
+#: includes/Integrations/Elementor/Widgets/SummaryWidget.php:164
 msgid "Style"
 msgstr ""
 
-#: includes/Integrations/Elementor/Widgets/MarqueeWidget.php:226
+#: includes/Integrations/Elementor/Widgets/MarqueeWidget.php:261
 msgid "Card border radius"
 msgstr ""
 
-#: includes/Integrations/Elementor/Widgets/MarqueeWidget.php:236
+#: includes/Integrations/Elementor/Widgets/MarqueeWidget.php:271
 msgid "Card padding"
 msgstr ""
 
-#: includes/Integrations/Elementor/Widgets/MarqueeWidget.php:252
+#: includes/Integrations/Elementor/Widgets/MarqueeWidget.php:287
 msgid "Card width"
 msgstr ""
 
-#: includes/Integrations/Elementor/Widgets/MarqueeWidget.php:259
+#: includes/Integrations/Elementor/Widgets/MarqueeWidget.php:294
 msgid "Reviewer name color"
 msgstr ""
 
-#: includes/Integrations/Elementor/Widgets/MarqueeWidget.php:261
+#: includes/Integrations/Elementor/Widgets/MarqueeWidget.php:296
 #: includes/Integrations/Elementor/Widgets/ReviewsWidget.php:194
 msgid "Verified badge color"
 msgstr ""
 
-#: includes/Integrations/Elementor/Widgets/MarqueeWidget.php:262
+#: includes/Integrations/Elementor/Widgets/MarqueeWidget.php:297
 #: includes/Integrations/Elementor/Widgets/ReviewsWidget.php:195
+#: includes/Integrations/Elementor/Widgets/SummaryWidget.php:142
 msgid "Stars color"
 msgstr ""
 
-#: includes/Integrations/Elementor/Widgets/MarqueeWidget.php:263
+#: includes/Integrations/Elementor/Widgets/MarqueeWidget.php:298
+#: includes/Integrations/Elementor/Widgets/ReviewsWidget.php:205
+#: includes/Integrations/Elementor/Widgets/SummaryWidget.php:143
+msgid "Empty stars color"
+msgstr ""
+
+#: includes/Integrations/Elementor/Widgets/MarqueeWidget.php:299
 #: includes/Integrations/Elementor/Widgets/ReviewsWidget.php:200
 msgid "Review text color"
+msgstr ""
+
+#: includes/Integrations/Elementor/Widgets/MarqueeWidget.php:303
+msgid "Pause button"
+msgstr ""
+
+#: includes/Integrations/Elementor/Widgets/MarqueeWidget.php:346
+msgid "No reviews match these marquee settings yet. Try a lower minimum rating, or turn off \"Verified buyers only\" and \"With photos only\". Visitors see nothing until reviews match."
 msgstr ""
 
 #: includes/Integrations/Elementor/Widgets/ReviewsWidget.php:38
@@ -2438,12 +2503,13 @@ msgid "Card"
 msgstr ""
 
 #: includes/Integrations/Elementor/Widgets/ReviewsWidget.php:160
-#: includes/Integrations/Elementor/Widgets/SummaryWidget.php:134
+#: includes/Integrations/Elementor/Widgets/SummaryWidget.php:191
+#: includes/Integrations/Elementor/Widgets/WidgetStyleTrait.php:124
 msgid "Border radius"
 msgstr ""
 
 #: includes/Integrations/Elementor/Widgets/ReviewsWidget.php:170
-#: includes/Integrations/Elementor/Widgets/SummaryWidget.php:144
+#: includes/Integrations/Elementor/Widgets/SummaryWidget.php:201
 msgid "Padding"
 msgstr ""
 
@@ -2475,6 +2541,18 @@ msgstr ""
 msgid "Does-not-recommend color"
 msgstr ""
 
+#: includes/Integrations/Elementor/Widgets/ReviewsWidget.php:208
+msgid "Star filter buttons"
+msgstr ""
+
+#: includes/Integrations/Elementor/Widgets/ReviewsWidget.php:209
+msgid "Topic buttons"
+msgstr ""
+
+#: includes/Integrations/Elementor/Widgets/ReviewsWidget.php:210
+msgid "Pagination"
+msgstr ""
+
 #: includes/Integrations/Elementor/Widgets/Stars.php:37
 msgid "Star Rating"
 msgstr ""
@@ -2499,20 +2577,68 @@ msgstr ""
 msgid "Review Summary"
 msgstr ""
 
-#: includes/Integrations/Elementor/Widgets/SummaryWidget.php:111
-msgid "Overall number color"
-msgstr ""
-
-#: includes/Integrations/Elementor/Widgets/SummaryWidget.php:113
-msgid "Bar fill color"
-msgstr ""
-
-#: includes/Integrations/Elementor/Widgets/SummaryWidget.php:114
-msgid "Bar track color"
+#: includes/Integrations/Elementor/Widgets/SummaryWidget.php:105
+msgid "Hide \"Customer reviews\" heading"
 msgstr ""
 
 #: includes/Integrations/Elementor/Widgets/SummaryWidget.php:115
+msgid "Hide star bars"
+msgstr ""
+
+#: includes/Integrations/Elementor/Widgets/SummaryWidget.php:127
+msgid "Heading"
+msgstr ""
+
+#: includes/Integrations/Elementor/Widgets/SummaryWidget.php:131
+msgid "Heading color"
+msgstr ""
+
+#: includes/Integrations/Elementor/Widgets/SummaryWidget.php:138
+msgid "Stars & count"
+msgstr ""
+
+#: includes/Integrations/Elementor/Widgets/SummaryWidget.php:147
+msgid "Stars size"
+msgstr ""
+
+#: includes/Integrations/Elementor/Widgets/SummaryWidget.php:157
+msgid "\"Based on N reviews\" color"
+msgstr ""
+
+#: includes/Integrations/Elementor/Widgets/SummaryWidget.php:168
+msgid "Overall number color"
+msgstr ""
+
+#: includes/Integrations/Elementor/Widgets/SummaryWidget.php:170
+msgid "Bar fill color"
+msgstr ""
+
+#: includes/Integrations/Elementor/Widgets/SummaryWidget.php:171
+msgid "Bar track color"
+msgstr ""
+
+#: includes/Integrations/Elementor/Widgets/SummaryWidget.php:172
 msgid "Criteria label color"
+msgstr ""
+
+#: includes/Integrations/Elementor/Widgets/WidgetStyleTrait.php:96
+msgid "Normal"
+msgstr ""
+
+#: includes/Integrations/Elementor/Widgets/WidgetStyleTrait.php:97
+msgid "Hover"
+msgstr ""
+
+#: includes/Integrations/Elementor/Widgets/WidgetStyleTrait.php:115
+msgid "Text color"
+msgstr ""
+
+#: includes/Integrations/Elementor/Widgets/WidgetStyleTrait.php:116
+msgid "Background color"
+msgstr ""
+
+#: includes/Integrations/Elementor/Widgets/WidgetStyleTrait.php:117
+msgid "Border color"
 msgstr ""
 
 #: includes/Integrations/Multilingual.php:447
@@ -2535,7 +2661,7 @@ msgstr ""
 msgid "What customers say"
 msgstr ""
 
-#: includes/Integrations/Widgets/MarqueeWidget.php:71
+#: includes/Integrations/Widgets/MarqueeWidget.php:78
 #: includes/Integrations/Widgets/RatingBadgeWidget.php:62
 #: includes/Integrations/Widgets/RecentReviewsWidget.php:78
 #: includes/Integrations/Widgets/SummaryWidget.php:63
@@ -2543,13 +2669,17 @@ msgstr ""
 msgid "Title:"
 msgstr ""
 
-#: includes/Integrations/Widgets/MarqueeWidget.php:75
+#: includes/Integrations/Widgets/MarqueeWidget.php:82
 #: includes/Integrations/Widgets/RecentReviewsWidget.php:82
 msgid "Number of reviews:"
 msgstr ""
 
-#: includes/Integrations/Widgets/MarqueeWidget.php:79
+#: includes/Integrations/Widgets/MarqueeWidget.php:86
 msgid "Minimum rating:"
+msgstr ""
+
+#: includes/Integrations/Widgets/MarqueeWidget.php:90
+msgid "Direction:"
 msgstr ""
 
 #: includes/Integrations/Widgets/RatingBadgeWidget.php:25
@@ -2847,11 +2977,6 @@ msgstr ""
 
 #: includes/Moderation/ListTable.php:226
 msgid "Move to trash"
-msgstr ""
-
-#: includes/Moderation/ListTable.php:278
-#: assets/js/blocks.js:163
-msgid "Product ID"
 msgstr ""
 
 #: includes/Moderation/ListTable.php:280
@@ -4736,10 +4861,6 @@ msgstr ""
 
 #: assets/js/blocks.js:148
 msgid "Marquee"
-msgstr ""
-
-#: assets/js/blocks.js:158
-msgid "Specific product"
 msgstr ""
 
 #: assets/js/blocks.js:191
